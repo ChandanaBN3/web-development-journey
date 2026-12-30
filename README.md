@@ -1,44 +1,24 @@
+
 # Web Development Journey
 
-This repository contains my web development learning journey.
+I'm learning web development by building projects and improving my skills.
 
-## Progress
+## Technologies
 
-### HTML
-- [x] HTML Basics
-- [x] Headings and Paragraphs
-- [x] Lists
-- [x] Links and Images
-- [x] Forms
-- [ ] Tables
-- [ ] Semantic HTML
-
-### CSS
-- [x] CSS Basics
-- [x] Selectors
-- [x] Box Model
-- [x] Flexbox
-- [ ] Grid
-- [ ] Responsive Design
-
-### JavaScript
-- [ ] JavaScript Basics
-- [ ] DOM
-- [ ] Events
-- [ ] APIs
-
-### React
-- [ ] React Basics
-- [ ] Components
-- [ ] Props
-- [ ] State
-- [ ] Hooks
-
-### Backend
-- [ ] Node.js
-- [ ] Express.js
-- [ ] MongoDB
+- HTML
+- CSS
+- JavaScript (Learning)
 
 ## Projects
 
-Projects will be added as I progress through my learning journey.
+### 1. Restaurant Landing Page – Savoria
+- Built using HTML and CSS.
+- Practised Flexbox, backgrounds, spacing and typography.
+- Created a restaurant homepage layout.
+
+## Practice
+- HTML basics
+- CSS basics
+- Flexbox
+- CSS positioning
+- Background images
